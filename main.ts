@@ -1,1 +1,1 @@
-console.log('Simmer broth with miso, ginger, and garlic, then add noodles, a soft-boiled egg, nori, and scallions for the perfect bowl of ramen.');
+console.log('Ramen: Simmer miso broth with ginger/garlic; add noodles, soft-boiled egg, nori, scallions.');
